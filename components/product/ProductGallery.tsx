@@ -28,7 +28,7 @@ export function ProductGallery({ photos }: { photos: ProductPhoto[] }) {
           fill
           priority
           sizes="(max-width: 1024px) 100vw, 50vw"
-          className="object-cover grayscale transition-all duration-300 ease-out hover:grayscale-0"
+          className="object-cover transition-all duration-300 ease-out lg:grayscale lg:hover:grayscale-0"
         />
         {/* Geometric corner accent */}
         <span className="absolute right-4 top-4 h-8 w-8 rounded-full border-2 border-ink bg-yellow" />
